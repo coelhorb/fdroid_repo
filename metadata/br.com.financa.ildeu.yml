@@ -1,0 +1,14 @@
+AuthorName: Ricardo Coelho
+Categories:
+- fdroid_repo
+CurrentVersionCode: 2147483647
+IssueTracker: ''
+Name: Ildeu
+SourceCode: ''
+Summary: Finanças do Ildeu, numa instalação separada do Finança Familiar
+WebSite: ''
+Description: |
+  O mesmo aplicativo do Finança Familiar, instalado à parte para controlar as
+  finanças do Ildeu com outro login, sem sair da conta da família.
+
+  Os dados são sincronizados com o servidor privado da família.
